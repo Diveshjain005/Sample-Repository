@@ -1,4 +1,4 @@
 # Sample-Repository
 This is a sample repository.
 <br>
-Author - Divesh
+Author - Divesh Jain
